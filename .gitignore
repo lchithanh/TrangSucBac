@@ -1,0 +1,78 @@
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# ENV
+# =========================
+.env
+.env.local
+.env.production
+.env.development
+
+# =========================
+# FRONTEND (React / Vite)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/.cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# =========================
+# BACKEND (Spring Boot / Maven / Gradle)
+# =========================
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/*.log
+
+# Gradle (nếu có)
+backend/.gradle/
+backend/build/
+
+# =========================
+# Upload folder (nếu bạn lưu ảnh upload local)
+# =========================
+backend/uploads/
+backend/src/main/resources/static/uploads/
+uploads/
+
+# =========================
+# Package output
+# =========================
+*.jar
+*.war
+*.zip
+*.tar
+*.tar.gz
+
+# =========================
+# Database file
+# =========================
+*.db
+*.sqlite
+*.sql
+# Eclipse / STS workspace
+.metadata/
+SpringBoot/.metadata/
+# ===== LOG FILES =====
+*.log
+*.out
+*.err
+
+# ===== TEMP / RANDOM FILES =====
+Untitled*
+d
+
+# ===== IMAGE FOLDER (nếu chỉ chứa ảnh upload/test) =====
+images/
